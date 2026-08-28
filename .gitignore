@@ -1,0 +1,7 @@
+# 视频文件（不上传到仓库）
+*.mp4
+
+# 系统 / 临时文件
+Thumbs.db
+.DS_Store
+desktop.ini
