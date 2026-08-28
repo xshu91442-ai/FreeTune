@@ -64,10 +64,11 @@ FreeTuneApp/           # 主程序源码（C# WinForms）
   ├─ MainForm.cs       # 主界面：格式选择、批量转换、进度与播放
   ├─ MusicUnlock.cs    # QQ/酷狗/网易云 加密格式解密核心
   ├─ SelfTest.cs       # 命令行自检模式 (--test)
-  ├─ app.ico           # 应用图标
-  └─ ffmpeg.exe        # 内置的 FFmpeg 引擎
+  └─ app.ico           # 应用图标
 research/              # 开发 / 测试阶段各类脚本与素材
 ```
+
+> 本仓库仅包含源码。内置的 **ffmpeg.exe** 引擎、编译好的程序（`FreeTune.exe`）与打包文件（`FreeTune.zip`）都在 [Releases 发布页](https://github.com/xshu91442-ai/FreeTune/releases/tag/v1.0.2.0) 提供下载。
 
 ---
 
